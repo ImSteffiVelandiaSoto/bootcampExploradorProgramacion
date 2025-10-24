@@ -1,0 +1,8 @@
+.carousel-item img{
+    height: 80vh;
+    object-fit: cover;
+}
+a{
+    text-decoration: none;
+    color: rgb(96, 8, 94);
+}

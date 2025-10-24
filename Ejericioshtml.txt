@@ -1,0 +1,29 @@
+Ejercicio 1: Lista de Equipos de Campamento
+Enunciado:
+Crea en tu página HTML una lista no ordenada (<ul>) con al menos 5 elementos que representen los objetos básicos que un campista debe llevar (ejemplo: carpa, linterna, cantimplora, brújula, saco de dormir).
+
+Objetivo: Practicar el uso de listas en HTML.
+
+Ejercicio 2: Tabla de Menú del Campamento
+
+Enunciado:
+Diseña una tabla (<table>) que muestre el menú de 3 días en el campamento. Debe incluir:
+
+Una fila con los nombres de los días.
+
+Una columna para desayuno, almuerzo y cena.
+
+Objetivo: Practicar tablas y organización de información.
+
+Ejercicio 3: Formulario de Registro
+
+Enunciado:
+Agrega un formulario (<form>) en el que cada campista pueda registrarse colocando:
+
+Nombre completo.
+
+Edad.
+
+Actividad favorita del campamento (usa una lista desplegable <select>).
+
+Objetivo: Practicar el uso de formularios básicos en HTML.
